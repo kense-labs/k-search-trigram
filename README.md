@@ -1,6 +1,6 @@
 # k-search-trigram
 
-K0708 · 三元字符索引 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0708 · 三元字符索引 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 三元字符(Trigram)索引提取与重合度计算器，提取长度>=3 字符串的全部 3-gram 哈希并计算文档与查询重合数。
 
@@ -11,7 +11,7 @@ K0708 · 三元字符索引 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import search_trigram;`：
 
 ```sh
-k add kense-labs/k-search-trigram --version "^0.1.0"
+k add kense-labs/k-search-trigram --version "^0.1.1"
 k lock
 k audit
 ```
