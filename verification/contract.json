@@ -1,0 +1,8 @@
+{
+  "scope": "三元字符(Trigram)索引提取与重合度计算器，提取长度>=3 字符串的全部 3-gram 哈希并计算文档与查询重合数。",
+  "domain": "6 组文档与 4 组查询串共 24 组三元字符索引测试。",
+  "mutant": [
+    "    if doc.len < 3 || query.len < 3 {",
+    "    if doc.len <= 3 || query.len < 3 {"
+  ]
+}
