@@ -1,4 +1,4 @@
-namespace core;
+namespace search_trigram_core;
 
 import std;
 

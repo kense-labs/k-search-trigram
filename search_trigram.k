@@ -1,7 +1,7 @@
 namespace search_trigram;
 
 import std;
-import .internal.core;
+import .internal.search_trigram_core;
 
 struct TrigramMatch {
     ok:          bool = false,
@@ -24,10 +24,10 @@ fn extract_grams(doc: const u8[:], query: const u8[:]) -> TrigramMatch {
     let qg = query.len - 2;
     var ov: i64 = 0;
     for i in 0..qg {
-        let qc = core::trigram_code(query[i], query[i + 1], query[i + 2]);
+        let qc = search_trigram_core::trigram_code(query[i], query[i + 1], query[i + 2]);
         var hit = false;
         for j in 0..dg {
-            if core::trigram_code(doc[j], doc[j + 1], doc[j + 2]) == qc {
+            if search_trigram_core::trigram_code(doc[j], doc[j + 1], doc[j + 2]) == qc {
                 hit = true;
                 break;
             }
