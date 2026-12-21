@@ -11,12 +11,12 @@ struct TrigramMatch {
     overlap:     i64  = 0,
 }
 
-fn trigram_diagnostic(rc: i64) -> const u8[:] {
+inline fn trigram_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "input shorter than 3 bytes for trigram index";
 }
 
-fn extract_grams(doc: const u8[:], query: const u8[:]) -> TrigramMatch {
+inline fn extract_grams(doc: const u8[:], query: const u8[:]) -> TrigramMatch {
     if doc.len < 3 || query.len < 3 {
         return TrigramMatch { ok: false, rc: 1, doc_grams: 0, query_grams: 0, overlap: 0 };
     }
